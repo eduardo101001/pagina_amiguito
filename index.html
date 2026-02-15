@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz San Valentín Amiguito! 🥺</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Arial', sans-serif;
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            max-width: 500px;
+            margin: 20px;
+        }
+        h1 {
+            color: #ff3366;
+            font-size: 2.5em;
+            margin: 0 0 20px 0;
+        }
+        .message {
+            color: #333;
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .heart {
+            font-size: 50px;
+            color: #ff3366;
+            animation: pulse 1.5s ease infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        .game-button {
+            background: #ff3366;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+        }
+        .game-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 20px rgba(255,51,102,0.4);
+        }
+        .friendship-message {
+            background: #f0f0f0;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+            font-style: italic;
+        }
+        .emoji-row {
+            font-size: 30px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="heart">❤️</div>
+        <h1>¡Feliz San Valentín amiguito chiquitom :3!</h1>
+        <div class="emoji-row">
+        </div>
+        <div class="message">
+            <strong>¡Para mi mejor amiguito!</strong>
+        </div>
+        
+        <div class="friendship-message">
+            "Te queiroooo musshooo amiguitooooom,<br>
+            espero y te guste este pequeñom regalo 🥺 .<br>
+            Gracias por ser mi amiguito eres el mejoooor"
+        </div>
+        
+        <p style="color: #666; font-size: 1.1em;">
+            eles mi chiquitom? 🥺
+        </p>
+        
+        <!-- Este es el link especial de San Valentín -->
+        <a href="#" class="game-button" onclick="mostrarSorpresa()">
+             ¡Haz clic aquí para tu sorpresa! 
+        </a>
+        
+        <div id="sorpresa" style="display: none; margin-top: 30px; padding: 20px; background: #ffe6f0; border-radius: 10px;">
+            <h2 style="color: #ff3366;">¡SORPRESA! 🎁</h2>
+            <p style="font-size: 1.2em;">Eres el mejor amiguito que eh tenido en velda.</p>
+            <p>quiero que sepas que este regalo lo hice con musho cariño para ti te mando un abachito 🥺</p>
+            <div style="font-size: 40px;">
+                🥺 🥺 🥺
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function mostrarSorpresa() {
+            var sorpresa = document.getElementById('sorpresa');
+            if (sorpresa.style.display === 'none') {
+                sorpresa.style.display = 'block';
+            } else {
+                sorpresa.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
